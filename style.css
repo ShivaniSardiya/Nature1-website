@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100%;
+    width: 100%;
+}
+:root{
+    --btn-color:#ffd936;
+    --text-color: #536942;
+}
+
+.background-img{
+    height: auto;
+    width: 100%;
+    background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url("header-hero.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.navbar {
+  background-color: transparent !important;
+}
+.navbar .nav-link, .navbar-brand {
+  color: #ffffff !important;
+   font-size: 16px;
+}
+.btn-color{
+    height: 50px;
+    padding: 16px 32px;
+    margin-bottom: 100px;
+    background-color: var(--btn-color);
+    color: var(--text-color);
+    border-radius: 5px;
+    border: none;
+}
+.btn-color:hover{
+    background-color: #fdc500;
+}
+
+.Our-service-element{
+     color: var(--text-color);
+}
+.custom-text-color{
+    color: var(--text-color);
+}
+.elements-contain{
+    height: 400px;
+    padding: 40px 0 30px;
+    background-color: #eff7f6;
+}
+.heading-contain {
+  padding: 10px 150px 20px;
+  font-size: 35px;
+  color: var(--text-color);
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+@media (max-width: 768px) {
+  .heading-contain {
+    padding: 10px 60px 20px;
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 576px) {
+  .heading-contain {
+    padding: 10px 20px 20px;
+    font-size: 22px;
+  }
+}
+
+
+.button-color{
+    padding: 15px 36px;
+    border: 1px solid var(--text-color);
+    color: var(--text-color);
+}
+.about-us-element{
+    color: var(--text-color);
+}
+.hd-element{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.last-img{
+    min-height: 50vh;
+    background-image: url("footer-hero-big.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+.last-contain {
+  font-size: 3.57rem;
+  color: var(--text-color);
+}
+.footer-contain{
+    height: 5rem;
+    display: flex;
+    padding: 3rem;
+    color: var(--text-color);
+}
+.footer-element{
+   padding-right: 10px;
+   /* text-align: justify; */
+   text-decoration: none;
+   color: var(--text-color);
+}
